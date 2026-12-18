@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yuqi Chen</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2937;
+      --muted: #5b6472;
+      --link: #1d4ed8;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 15.5px;
+      padding: 64px 20px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 14px;
+    }
+
+    .bio {
+      margin-bottom: 16px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.92rem;
+    }
+
+    .links .sep {
+      color: var(--border);
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pub-item {
+      margin-bottom: 16px;
+    }
+
+    .pub-title {
+      font-weight: 600;
+    }
+
+    .pub-authors {
+      font-size: 0.93rem;
+      color: #374151;
+    }
+
+    .pub-venue {
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 48px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Yuqi Chen</h1>
+      <div class="subtitle">Ph.D. Student in Computer Science, University of Vermont</div>
+      <p class="bio">
+        My research focuses on self-supervised and contrastive representation learning,
+        Multimodal LLMs (MLLMs), and cross-modal retrieval.
+      </p>
+      <div class="links">
+        <a href="https://github.com/yuqichen888" target="_blank" rel="noopener">GitHub</a>
+        <span class="sep">|</span>
+        <span style="color: var(--muted);">Email: yuqi.chen [at] uvm.edu</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Selected Publications</h2>
+      <div class="pub-item">
+        <div class="pub-title">
+          <a href="https://openaccess.thecvf.com/content/CVPR2026F/html/Chen_Turning_Generators_into_Retrievers_Unlocking_MLLMs_for_Natural_Language-Guided_Geo-Localization_CVPRF_2026_paper.html" target="_blank" rel="noopener">
+            Turning Generators into Retrievers: Unlocking MLLMs for Natural Language-Guided Geo-Localization
+          </a>
+        </div>
+        <div class="pub-authors"><strong>Yuqi Chen</strong>, X. Zhang, A. Arrabi, W. Sultani, C. Chen, S. Wshah</div>
+        <div class="pub-venue">CVPR Findings, 2026</div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-title">Contrast and Clustering: Learning Neighborhood Pair Representation for Source-free Domain Adaptation</div>
+        <div class="pub-authors"><strong>Yuqi Chen</strong>, Xiangbin Zhu, Yonggang Li, Yingjian Li, Haojie Fang</div>
+        <div class="pub-venue">Signal Processing: Image Communication, 2025</div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-title">Enhanced Semantic Feature Pyramid Network for Small Object Detection</div>
+        <div class="pub-authors"><strong>Yuqi Chen</strong>, Xiangbin Zhu, Yonggang Li, Yuanwang Wei, Lihua Ye</div>
+        <div class="pub-venue">Signal Processing: Image Communication, 2023</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Service</h2>
+      <p style="font-size: 0.94rem; color: #374151;">Reviewer for CVPR</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Yuqi Chen
+    </footer>
+
+  </div>
+</body>
+</html>
