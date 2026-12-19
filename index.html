@@ -28,18 +28,16 @@
       padding: 48px 40px 64px;
     }
 
-    
     .page-layout {
-      max-width: 1200px;
+      max-width: 1180px;
       margin: 0 auto;
       display: flex;
       align-items: flex-start;
-      gap: 56px;
+      gap: 60px;
     }
 
- 
     .sidebar {
-      flex: 0 0 340px;
+      flex: 0 0 320px;
       position: sticky;
       top: 48px;
     }
@@ -50,13 +48,35 @@
       display: block;
       border-radius: 14px;
       box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+      margin-bottom: 20px;
     }
 
-   
+    .profile-name {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .profile-subtitle {
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.45;
+      margin-bottom: 14px;
+    }
+
+    .profile-links {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.92rem;
+    }
+
     .main-content {
       flex: 1;
       min-width: 0;
-      padding-top: 4px;
+      padding-top: 2px;
     }
 
     a {
@@ -68,46 +88,8 @@
       text-decoration: underline;
     }
 
-    header {
-      margin-bottom: 28px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    h1 {
-      font-size: 2.1rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 4px;
-      line-height: 1.2;
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 1rem;
-      margin-bottom: 14px;
-    }
-
-    .bio {
-      margin-bottom: 16px;
-      max-width: 680px;
-      color: #374151;
-    }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.93rem;
-    }
-
-    .links .sep {
-      color: #d1d5db;
-    }
-
     section {
-      margin-bottom: 28px;
+      margin-bottom: 30px;
     }
 
     h2 {
@@ -116,6 +98,12 @@
       margin-bottom: 14px;
       padding-bottom: 6px;
       border-bottom: 1px solid var(--border);
+    }
+
+    .bio {
+      color: #374151;
+      max-width: 680px;
+      font-size: 0.98rem;
     }
 
     .pub-item {
@@ -158,20 +146,24 @@
       color: var(--muted);
     }
 
-    
     @media (max-width: 860px) {
       body {
         padding: 28px 20px 40px;
       }
       .page-layout {
         flex-direction: column;
-        gap: 28px;
+        gap: 32px;
       }
       .sidebar {
         position: static;
         flex: none;
         width: 100%;
-        max-width: 280px;
+        max-width: 300px;
+      }
+      .profile-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px;
       }
     }
   </style>
@@ -181,25 +173,26 @@
 
     <aside class="sidebar">
       <img src="image.jpg" alt="Yuqi Chen" class="avatar" />
+      <h1 class="profile-name">Yuqi Chen</h1>
+      <div class="profile-subtitle">
+        Ph.D. Student in Computer Science<br />
+        University of Vermont
+      </div>
+      <div class="profile-links">
+        <a href="https://scholar.google.com/citations?user=zXe1SZYAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://github.com/yuqichen888" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:yuqi.chen@uvm.edu">yuqi.chen@uvm.edu</a>
+      </div>
     </aside>
 
-    
     <main class="main-content">
-      <header>
-        <h1>Yuqi Chen</h1>
-        <div class="subtitle">Ph.D. Student in Computer Science, University of Vermont</div>
+      <section>
+        <h2>About</h2>
         <p class="bio">
           My research focuses on self-supervised and contrastive representation learning,
           Multimodal LLMs (MLLMs), and foundation models.
         </p>
-        <div class="links">
-          <a href="https://scholar.google.com/citations?user=zXe1SZYAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-          <span class="sep">|</span>
-          <a href="https://github.com/yuqichen888" target="_blank" rel="noopener">GitHub</a>
-          <span class="sep">|</span>
-          <a href="mailto:yuqi.chen@uvm.edu">yuqi.chen@uvm.edu</a>
-        </div>
-      </header>
+      </section>
 
       <section>
         <h2>Publications</h2>
