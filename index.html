@@ -23,14 +23,40 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.55;
+      line-height: 1.6;
       font-size: 15px;
-      padding: 36px 24px 48px;
+      padding: 48px 40px 64px;
     }
 
-    .container {
-      max-width: 1020px;
+    
+    .page-layout {
+      max-width: 1200px;
       margin: 0 auto;
+      display: flex;
+      align-items: flex-start;
+      gap: 56px;
+    }
+
+ 
+    .sidebar {
+      flex: 0 0 340px;
+      position: sticky;
+      top: 48px;
+    }
+
+    .avatar {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 14px;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+    }
+
+   
+    .main-content {
+      flex: 1;
+      min-width: 0;
+      padding-top: 4px;
     }
 
     a {
@@ -43,73 +69,63 @@
     }
 
     header {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      margin-bottom: 24px;
+      margin-bottom: 28px;
       padding-bottom: 20px;
       border-bottom: 1px solid var(--border);
     }
 
-    .avatar {
-      width: 260px;      
-      height: auto;      
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      flex-shrink: 0;
-    }
-
-    .header-text {
-      flex: 1;
-    }
-
     h1 {
-      font-size: 1.85rem;
+      font-size: 2.1rem;
       font-weight: 700;
       letter-spacing: -0.02em;
-      margin-bottom: 2px;
+      margin-bottom: 4px;
+      line-height: 1.2;
     }
 
     .subtitle {
       color: var(--muted);
-      font-size: 0.96rem;
-      margin-bottom: 10px;
+      font-size: 1rem;
+      margin-bottom: 14px;
     }
 
     .bio {
-      margin-bottom: 12px;
+      margin-bottom: 16px;
       max-width: 680px;
+      color: #374151;
     }
 
     .links {
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
       gap: 10px;
-      font-size: 0.92rem;
+      font-size: 0.93rem;
     }
 
     .links .sep {
-      color: var(--border);
+      color: #d1d5db;
     }
 
     section {
-      margin-bottom: 24px;
+      margin-bottom: 28px;
     }
 
     h2 {
-      font-size: 1.12rem;
+      font-size: 1.15rem;
       font-weight: 600;
-      margin-bottom: 12px;
-      padding-bottom: 4px;
+      margin-bottom: 14px;
+      padding-bottom: 6px;
       border-bottom: 1px solid var(--border);
     }
 
     .pub-item {
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .pub-title {
       font-weight: 600;
+      line-height: 1.4;
+      margin-bottom: 2px;
     }
 
     .pub-authors {
@@ -125,50 +141,51 @@
 
     .pub-links {
       font-size: 0.87rem;
-      margin-top: 2px;
+      margin-top: 3px;
     }
 
     .service-row {
       font-size: 0.93rem;
       color: #374151;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
 
     footer {
-      margin-top: 32px;
-      padding-top: 12px;
+      margin-top: 36px;
+      padding-top: 14px;
       border-top: 1px solid var(--border);
       font-size: 0.82rem;
       color: var(--muted);
     }
 
-    @media (max-width: 600px) {
+    
+    @media (max-width: 860px) {
       body {
-        padding: 24px 16px 36px;
+        padding: 28px 20px 40px;
       }
-      header {
+      .page-layout {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 16px;
+        gap: 28px;
       }
-      .avatar {
-      width: 180px;
-      height: auto;       
-      border-radius: 12px;    
-      object-fit: cover;
-      object-position: center bottom;
-      border: 1px solid var(--border);
-      flex-shrink: 0;
-    }
+      .sidebar {
+        position: static;
+        flex: none;
+        width: 100%;
+        max-width: 280px;
+      }
     }
   </style>
 </head>
 <body>
-  <div class="container">
+  <div class="page-layout">
 
-    <header>
+    <aside class="sidebar">
       <img src="image.jpg" alt="Yuqi Chen" class="avatar" />
-      <div class="header-text">
+    </aside>
+
+    
+    <main class="main-content">
+      <header>
         <h1>Yuqi Chen</h1>
         <div class="subtitle">Ph.D. Student in Computer Science, University of Vermont</div>
         <p class="bio">
@@ -180,47 +197,47 @@
           <span class="sep">|</span>
           <a href="https://github.com/yuqichen888" target="_blank" rel="noopener">GitHub</a>
           <span class="sep">|</span>
-          <span style="color: var(--muted);">Email: yuqi.chen@uvm.edu</span>
+          <a href="mailto:yuqi.chen@uvm.edu">yuqi.chen@uvm.edu</a>
         </div>
-      </div>
-    </header>
+      </header>
 
-    <section>
-      <h2>Publications</h2>
+      <section>
+        <h2>Publications</h2>
 
-      <div class="pub-item">
-        <div class="pub-title">Turning Generators into Retrievers: Unlocking MLLMs for Natural Language-Guided Geo-Localization</div>
-        <div class="pub-authors"><strong>Yuqi Chen</strong>, Xiaohan Zhang, Ahmad Arrabi, Waqas Sultani, Chen Chen, Safwan Wshah</div>
-        <div class="pub-venue">CVPR Findings, 2026</div>
-        <div class="pub-links">
-          <a href="https://openaccess.thecvf.com/content/CVPR2026F/html/Chen_Turning_Generators_into_Retrievers_Unlocking_MLLMs_for_Natural_Language-Guided_Geo-Localization_CVPRF_2026_paper.html" target="_blank" rel="noopener">[Paper]</a>
-          &nbsp;&middot;&nbsp;
-          <a href="https://github.com/yuqichen888/NGCG-MLLMs" target="_blank" rel="noopener">[Code]</a>
+        <div class="pub-item">
+          <div class="pub-title">Turning Generators into Retrievers: Unlocking MLLMs for Natural Language-Guided Geo-Localization</div>
+          <div class="pub-authors"><strong>Yuqi Chen</strong>, Xiaohan Zhang, Ahmad Arrabi, Waqas Sultani, Chen Chen, Safwan Wshah</div>
+          <div class="pub-venue">CVPR Findings, 2026</div>
+          <div class="pub-links">
+            <a href="https://openaccess.thecvf.com/content/CVPR2026F/html/Chen_Turning_Generators_into_Retrievers_Unlocking_MLLMs_for_Natural_Language-Guided_Geo-Localization_CVPRF_2026_paper.html" target="_blank" rel="noopener">[Paper]</a>
+            &nbsp;&middot;&nbsp;
+            <a href="https://github.com/yuqichen888/NGCG-MLLMs" target="_blank" rel="noopener">[Code]</a>
+          </div>
         </div>
-      </div>
 
-      <div class="pub-item">
-        <div class="pub-title">Contrast and Clustering: Learning Neighborhood Pair Representation for Source-free Domain Adaptation</div>
-        <div class="pub-authors"><strong>Yuqi Chen</strong>, Xiangbin Zhu, Yonggang Li, Yingjian Li, Haojie Fang</div>
-        <div class="pub-venue">Signal Processing: Image Communication, 2025</div>
-      </div>
+        <div class="pub-item">
+          <div class="pub-title">Contrast and Clustering: Learning Neighborhood Pair Representation for Source-free Domain Adaptation</div>
+          <div class="pub-authors"><strong>Yuqi Chen</strong>, Xiangbin Zhu, Yonggang Li, Yingjian Li, Haojie Fang</div>
+          <div class="pub-venue">Signal Processing: Image Communication, 2025</div>
+        </div>
 
-      <div class="pub-item">
-        <div class="pub-title">Enhanced Semantic Feature Pyramid Network for Small Object Detection</div>
-        <div class="pub-authors"><strong>Yuqi Chen</strong>, Xiangbin Zhu, Yonggang Li, Yuanwang Wei, Lihua Ye</div>
-        <div class="pub-venue">Signal Processing: Image Communication, 2023</div>
-      </div>
-    </section>
+        <div class="pub-item">
+          <div class="pub-title">Enhanced Semantic Feature Pyramid Network for Small Object Detection</div>
+          <div class="pub-authors"><strong>Yuqi Chen</strong>, Xiangbin Zhu, Yonggang Li, Yuanwang Wei, Lihua Ye</div>
+          <div class="pub-venue">Signal Processing: Image Communication, 2023</div>
+        </div>
+      </section>
 
-    <section>
-      <h2>Service</h2>
-      <p class="service-row"><strong>Conference Reviewer:</strong> CVPR</p>
-      <p class="service-row"><strong>Teaching Assistant:</strong> CS 3540 / CSYS 5540 (Machine Learning / Advanced Machine Learning), University of Vermont, Fall 2026</p>
-    </section>
+      <section>
+        <h2>Service</h2>
+        <p class="service-row"><strong>Conference Reviewer:</strong> CVPR</p>
+        <p class="service-row"><strong>Teaching Assistant:</strong> CS 3540 / CSYS 5540 (Machine Learning / Advanced Machine Learning), University of Vermont, Fall 2026</p>
+      </section>
 
-    <footer>
-      &copy; 2026 Yuqi Chen
-    </footer>
+      <footer>
+        &copy; 2026 Yuqi Chen
+      </footer>
+    </main>
 
   </div>
 </body>
